@@ -5,8 +5,8 @@ export default function Hero() {
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img
         className="absolute inset-0 z-0 h-full w-full object-cover"
-        src="/portfolio/coppola-capoluogo/04.webp"
-        alt="Capoluogo Coppola, prospettiva d’insieme del progetto"
+        src="/portfolio/rigenerazione-urbana/04.webp"
+        alt="Rigenerazione urbana, prospettiva d’insieme del progetto"
         width="1920"
         height="1080"
         fetchPriority="high"

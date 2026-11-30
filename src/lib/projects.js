@@ -17,19 +17,19 @@ export const filters = [
 export const heroImages = ["/portfolio/hero/1.webp", "/portfolio/hero/2.webp", "/portfolio/hero/3.webp", "/portfolio/hero/4.webp", "/portfolio/hero/5.webp", "/portfolio/hero/6.webp"];
 
 // Per usare un video slow motion come apertura: metti il file in public/portfolio/hero/
-// (MP4 H.264, 1080p, max ~8 MB) e imposta heroVideo = { src: "/portfolio/hero/coppola.mp4", poster: "/portfolio/hero/1.webp" }.
+// (MP4 H.264, 1080p, max ~8 MB) e imposta heroVideo = { src: "/portfolio/hero/video.mp4", poster: "/portfolio/hero/1.webp" }.
 export const heroVideo = { src: "/portfolio/hero/slowmotion.mp4", poster: "/portfolio/hero/1.webp" };
 
 export const projects = [
   {
-    "slug": "coppola-capoluogo",
-    "film": { "title": "Capoluogo Coppola — In movimento", "src": "/portfolio/coppola-capoluogo/film-chill-house-rev03.mp4" },
-    "title": "Capoluogo Coppola — Rigenerazione Urbana",
+    "slug": "rigenerazione-urbana",
+    "film": { "title": "Rigenerazione Urbana — In movimento", "src": "/portfolio/rigenerazione-urbana/film-chill-house-rev03.mp4" },
+    "title": "Rigenerazione Urbana",
     "kicker": "Progetto di Rigenerazione Urbana",
     "category": "urbanistica",
     "categoryLabel": "Urbanistica",
-    "teaser": "Riqualificazione di un'area industriale dismessa: nuovo polo residenziale di 60 alloggi in classe A4, standard NZEB.",
-    "fullDesc": "Progetto di Rigenerazione Urbana: riqualificazione di un'area industriale dismessa, ai sensi della normativa regionale Campania. L'ex industria conserviera diventa un nuovo polo residenziale di pregio, con cessione al Comune di una zona attrezzata a verde pubblico e parcheggio. 60 alloggi in classe A4, standard NZEB, con consumi ridotti fino a 10 volte.",
+    "teaser": "Riqualificazione di un'area industriale dismessa: nuovo polo residenziale in classe A4, standard NZEB.",
+    "fullDesc": "Progetto di Rigenerazione Urbana: riqualificazione di un'area industriale dismessa, ai sensi della normativa regionale Campania. L'ex industria conserviera diventa un nuovo polo residenziale di pregio, con cessione al Comune di una zona attrezzata a verde pubblico e parcheggio. Edifici in classe A4, standard NZEB.",
     "captions": [
         "Inquadramento dell'area di intervento: stato di fatto dell'ex sito industriale, perimetro e posizione strategica.",
         "Vista aerea e planivolumetria: compattezza dell'impianto, copertura piana e spazi aperti.",
@@ -41,14 +41,14 @@ export const projects = [
         "Percorso di arrivo al complesso: il fronte residenziale incorniciato dagli alberi. Immagine originale 7-COPPOLA.tif."
     ],
     "images": [
-        "/portfolio/coppola-capoluogo/01.webp",
-        "/portfolio/coppola-capoluogo/02.webp",
-        "/portfolio/coppola-capoluogo/03.webp",
-        "/portfolio/coppola-capoluogo/04.webp",
-        "/portfolio/coppola-capoluogo/05.webp",
-        "/portfolio/coppola-capoluogo/06.webp",
-        "/portfolio/coppola-capoluogo/07.webp",
-        "/portfolio/coppola-capoluogo/08.webp"
+        "/portfolio/rigenerazione-urbana/01.webp",
+        "/portfolio/rigenerazione-urbana/02.webp",
+        "/portfolio/rigenerazione-urbana/03.webp",
+        "/portfolio/rigenerazione-urbana/04.webp",
+        "/portfolio/rigenerazione-urbana/05.webp",
+        "/portfolio/rigenerazione-urbana/06.webp",
+        "/portfolio/rigenerazione-urbana/07.webp",
+        "/portfolio/rigenerazione-urbana/08.webp"
     ],
     "sizes": [
         [
@@ -84,7 +84,7 @@ export const projects = [
             1080
         ]
     ],
-    "cover": "/portfolio/coppola-capoluogo/04.webp",
+    "cover": "/portfolio/rigenerazione-urbana/04.webp",
     "coverSize": [
         1920,
         1080
