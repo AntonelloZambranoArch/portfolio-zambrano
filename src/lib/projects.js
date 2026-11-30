@@ -38,7 +38,7 @@ export const projects = [
         "Dettaglio prospettico: il varco di accesso, finiture di pregio e illuminazione.",
         "Percorsi pedonali e integrazione del verde: piano terra e ingressi ai garage.",
         "Vista notturna: illuminazione integrata nelle facciate.",
-        "Percorso di arrivo al complesso: il fronte residenziale incorniciato dagli alberi. Immagine originale 7-COPPOLA.tif."
+        "Percorso di arrivo al complesso: il fronte residenziale incorniciato dagli alberi."
     ],
     "images": [
         "/portfolio/rigenerazione-urbana/01.webp",
